@@ -1,0 +1,10 @@
+{
+  "name": "NEXUS-X JARVIS Command Center",
+  "short_name": "NEXUS-X",
+  "description": "Command center for the NEXUS-X intelligent robotic vehicle.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d17",
+  "theme_color": "#080d17",
+  "icons": [{ "src": "/nexus-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
